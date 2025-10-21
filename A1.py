@@ -1,0 +1,5 @@
+print('Welocome to the world of coding.')
+print(7+5)
+print('Tiana\nLawale')
+print('hello to',end='#')
+print('python class')
